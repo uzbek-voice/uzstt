@@ -11,14 +11,15 @@ O'zbek tili uchun **ochiq va mutlaqo bepul** nutqni tanish (speech-to-text) mode
 | **uzstt** (shu repo) | Ma'lumot tayyorlash, avtomatik belgilash, o'qitish, server |
 | [uznorm](https://github.com/uzbek-voice/uznorm) | O'zbek matnini normalizatsiya qilish: apostroflar, kirill → lotin, raqamlar |
 | [uzbench](https://github.com/uzbek-voice/uzbench) | Modellarni bir xil test to'plamida solishtirish (UzBench) |
-| [ovoz-bot](https://github.com/uzbek-voice/ovoz-bot) | Telegram orqali erkin nutq yig'ish |
+| [ovoz-bot](https://github.com/uzbek-voice/ovoz-bot) | Telegram bot: ovozli xabar → matn. Hech narsa saqlamaydi |
 
 ## Yondashuv
 
 1. **Noldan emas:** asos — [GigaAM-Multilingual-v2](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2) (MIT). Batafsil: [docs/MODELS.md](docs/MODELS.md).
 2. **Avval o'lchov:** har bir qaror [UzBench](https://github.com/uzbek-voice/uzbench) natijasiga asoslanadi.
-3. **Asosiy kamchilik — erkin nutq:** ochiq ma'lumotning deyarli hammasi o'qib aytilgan nutq. Erkin suhbat, telefon, shovqin va shevalar yig'iladi.
+3. **Asosiy kamchilik — erkin nutq:** ochiq ma'lumotning deyarli hammasi o'qib aytilgan nutq. Erkin nutq ochiq litsenziyali manbalardan va media hamkorlardan (yozma ruxsat bilan) olinadi, telefon va shovqin augmentatsiya bilan simulyatsiya qilinadi.
 4. **Faqat huquqi aniq ma'lumot:** [docs/DATA_POLICY.md](docs/DATA_POLICY.md), manbalar — [data/cards/](data/cards).
+5. **Foydalanuvchilar ovozi saqlanmaydi:** xizmatlarimiz (ovoz-bot, server) audioni faqat matnga o'girish uchun ishlatadi va darhol o'chiradi.
 
 ## Tuzilma
 
@@ -74,8 +75,7 @@ Har bir bo'lak `accept` (avtomatik qabul), `review` (odam tekshiradi) yoki `reje
 
 ## Qanday yordam berish mumkin
 
-* **Ovoz bering:** ovoz-bot ishga tushganda erkin gapirib yozuv qoldiring.
-* **Tekshiring:** Common Voice'da o'zbekcha yozuvlarni tasdiqlang — hamma uchun ochiq ma'lumot ko'payadi.
+* **Common Voice:** [commonvoice.mozilla.org](https://commonvoice.mozilla.org/uz) da o'zbekcha gaplarni o'qing va boshqalarning yozuvlarini tasdiqlang — hamma uchun ochiq ma'lumot ko'payadi.
 * **Matnlarni tuzating:** Label Studio'da avtomatik matnlarni tekshirish.
 * **GPU yoki hamkorlik:** universitetlar, media, call-markazlar — issue oching.
 

@@ -17,22 +17,16 @@ Bu loyiha ochiq va bepul bo'lgani uchun, har bir ma'lumotning huquqiy holati ani
 * UzBench (ochiq va yopiq qismi), FLEURS test, USC test, Common Voice dev/test — **hech qachon** o'qitishga qo'shilmaydi.
 * Bir xil gap o'qitishda ham, testda ham bo'lmasligi kerak (`uzstt.data.commonvoice --exclude dev test`).
 
-## 3. Rozilik
+## 3. Foydalanuvchilar ovozi saqlanmaydi
 
-* O'zimiz yig'adigan har bir ovoz yozuvi uchun yozuvchining aniq roziligi olinadi: qaysi litsenziyada e'lon qilinishi, kim ishlatishi mumkinligi. Namuna: [ovoz-bot rozilik matni](https://github.com/uzbek-voice/ovoz-bot/blob/main/consent/rozilik.md).
-* Litsenziyalar: kod va modellar — **MIT**; o'zimiz yig'gan yozuvlar va matnlar — **CC BY 4.0**.
-* Ochiq ovoz to'plamlari Hugging Face'da cheklangan kirish (gated) bilan e'lon qilinadi: yuklab oluvchi ovoz egasini aniqlashga urinmaslik va ovozni klonlamaslik shartiga rozi bo'ladi.
-* Ovoz sintezi (TTS, ovoz klonlash) uchun **alohida** rozilik kerak.
-* 18 yoshdan kichiklardan yozuv olinmaydi.
-* Yozuvchi istalgan vaqtda o'z yozuvlarini o'chirishni so'rashi mumkin.
+* Xizmatlarimiz (ovoz-bot, keyinchalik server) audio va matnni faqat javob qaytarish uchun ishlatadi va darhol o'chiradi. Ma'lumotlar bazasi yo'q, loglarda matn va foydalanuvchi ID'lari yozilmaydi.
+* Odamlarning shaxsiy yozuvlari (xizmatga yuborilgan audio, telefon qo'ng'iroqlari) o'qitish uchun yig'ilmaydi.
+* Telefon sifatidagi va shovqinli nutq augmentatsiya bilan simulyatsiya qilinadi (8 kHz, kodeklar, shovqin).
 
-## 4. Shaxsiy ma'lumotlar
+## 4. Litsenziyalar
 
-* Ovoz — shaxsiy ma'lumot. O'zbekistonda fuqarolarning shaxsiy ma'lumotlarini mamlakat ichida saqlash talabi bor; batafsil yurist bilan tekshiring.
-* Telefon qo'ng'iroqlari va hamkorlardan olingan yozuvlar:
-  * anonimlashtiriladi (ism, telefon raqami, manzil, karta raqami)
-  * O'zbekistondagi serverda saqlanadi
-  * tashqi API'larga yuborilmaydi va ommaga chiqarilmaydi
+* Kod va modellar — **MIT**.
+* Biz e'lon qiladigan to'plamlar (masalan, UzBench ochiq qismi) — **CC BY 4.0**, agar manbalarning litsenziyasi bunga ruxsat bersa.
 
 ## 5. Git
 

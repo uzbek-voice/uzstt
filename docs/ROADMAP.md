@@ -26,8 +26,8 @@ katta model (GPU server) va kichik model (CPU, telefon, internetsiz).
 
 ## 2-bosqich (2–3 oy): ma'lumot
 
-- [ ] [ovoz-bot](https://github.com/uzbek-voice/ovoz-bot): Telegram orqali erkin nutq yig'ish
-- [ ] Hamkorlar: podkasterlar, radio/TV, universitetlar (yozma ruxsat bilan)
+- [ ] Ochiq litsenziyali erkin nutq: YouTube'dagi Creative Commons videolar, ochiq podkastlar
+- [ ] Hamkorlar: podkasterlar, radio/TV, universitetlar (e'lon qilingan materiallar, yozma ruxsat bilan)
 - [ ] Avtomatik belgilash: 3 ta model kelishuvi (`uzstt.pseudolabel`) + Label Studio'da tekshiruv
 - [ ] Maqsad: 2000+ soat jami, 300+ soat odam tekshirgan erkin nutq
 
@@ -43,7 +43,9 @@ katta model (GPU server) va kichik model (CPU, telefon, internetsiz).
 
 - [ ] ONNX eksport, int8, sherpa-onnx
 - [ ] Docker server: REST + WebSocket streaming
-- [ ] Android namunasi, Telegram bot (ovozli xabar → matn)
+- [x] [ovoz-bot](https://github.com/uzbek-voice/ovoz-bot) kodi: Telegram'da ovozli xabar → matn, hech narsa saqlamaydi (hozircha GigaAM-v2)
+- [ ] ovoz-bot'ni serverga joylash va uzstt modeliga ulash
+- [ ] Android namunasi
 - [ ] Uzun audio: bo'laklash, SRT/VTT subtitr
 
 ## 5-bosqich (6-oy): v1.0
