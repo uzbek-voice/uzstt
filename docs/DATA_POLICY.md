@@ -19,7 +19,9 @@ Bu loyiha ochiq va bepul bo'lgani uchun, har bir ma'lumotning huquqiy holati ani
 
 ## 3. Rozilik
 
-* O'zimiz yig'adigan har bir ovoz yozuvi uchun yozuvchining aniq roziligi olinadi: qaysi litsenziyada (CC BY 4.0 yoki CC0) e'lon qilinishi, kim ishlatishi mumkinligi.
+* O'zimiz yig'adigan har bir ovoz yozuvi uchun yozuvchining aniq roziligi olinadi: qaysi litsenziyada e'lon qilinishi, kim ishlatishi mumkinligi. Namuna: [ovoz-bot rozilik matni](https://github.com/uzbek-voice/ovoz-bot/blob/main/consent/rozilik.md).
+* Litsenziyalar: kod va modellar — **MIT**; o'zimiz yig'gan yozuvlar va matnlar — **CC BY 4.0**.
+* Ochiq ovoz to'plamlari Hugging Face'da cheklangan kirish (gated) bilan e'lon qilinadi: yuklab oluvchi ovoz egasini aniqlashga urinmaslik va ovozni klonlamaslik shartiga rozi bo'ladi.
 * Ovoz sintezi (TTS, ovoz klonlash) uchun **alohida** rozilik kerak.
 * 18 yoshdan kichiklardan yozuv olinmaydi.
 * Yozuvchi istalgan vaqtda o'z yozuvlarini o'chirishni so'rashi mumkin.
