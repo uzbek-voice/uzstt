@@ -1,0 +1,17 @@
+id: feruzaspeech
+name: FeruzaSpeech
+url: https://huggingface.co/datasets/k2speech/FeruzaSpeech
+paper: https://arxiv.org/abs/2410.00035
+license: other (gated, shartlarga rozilik kerak)
+hours_total: 60
+speakers: 1
+speech_type: read
+use: research-only
+status: research-only
+redistribute: false
+attribution_required: true
+notes: >
+  Bitta diktor, punktuatsiya va katta-kichik harflar bilan. Mualliflar "ilmiy tadqiqot
+  uchun" deb yozgan; tijoriy foydalanish aniq emas. Ochiq model o'qitishda ishlatishdan
+  oldin mualliflar bilan bog'laning. Kelajakda TTS uchun ham qiziq.
+verified: 2026-12-02

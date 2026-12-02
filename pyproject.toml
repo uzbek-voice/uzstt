@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling>=1.18"]
+build-backend = "hatchling.build"
+
+[project]
+name = "uzstt"
+version = "0.0.1"
+description = "O'zbek tili uchun ochiq nutqni tanish (STT): ma'lumot, avtomatik belgilash, o'qitish"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "uzbek-voice" }]
+dependencies = [
+    "uznorm @ git+https://github.com/uzbek-voice/uznorm.git@main",
+    "uzbench @ git+https://github.com/uzbek-voice/uzbench.git@main",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5", "pyyaml>=6"]
+
+[project.urls]
+Homepage = "https://github.com/uzbek-voice/uzstt"
+Issues = "https://github.com/uzbek-voice/uzstt/issues"
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/uzstt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]

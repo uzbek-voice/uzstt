@@ -1,0 +1,13 @@
+id: yodas
+name: YODAS (uz000)
+url: https://huggingface.co/datasets/espnet/yodas
+license: CC-BY (kartochkada cc-by-4.0, asl kontent CC BY 3.0)
+hours_total: 5.29
+speech_type: mixed
+use: train
+status: approved
+redistribute: true
+attribution_required: true
+notes: >
+  YouTube'dagi Creative Commons videolar, qo'lda yozilgan subtitrlar. Hajmi kichik.
+verified: 2026-12-02

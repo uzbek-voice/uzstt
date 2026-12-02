@@ -1,0 +1,18 @@
+id: commonvoice
+name: Mozilla Common Voice (Uzbek)
+url: https://datacollective.mozillafoundation.org/datasets/cmn29fa4y0150o1073fqww73p
+version: "25.0 (2026-03-09)"
+license: CC0-1.0
+hours_total: 265.75
+hours_validated: 101.01
+speakers: 2299
+speech_type: read
+use: train
+status: approved
+redistribute: true
+attribution_required: false
+notes: >
+  O'qib aytilgan nutq, MP3. O'qitish uchun train (yoki validated) bo'lagi; dev/test
+  gaplari o'qitishga qo'shilmaydi (uzstt.data.commonvoice --exclude dev test).
+  Tasdiqlanmagan ~165 soat ko'ngillilar tekshirishini kutmoqda.
+verified: 2026-12-02

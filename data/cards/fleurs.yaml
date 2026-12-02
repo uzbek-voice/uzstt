@@ -1,0 +1,15 @@
+id: fleurs
+name: Google FLEURS (uz_uz)
+url: https://huggingface.co/datasets/google/fleurs
+version: "2022"
+license: CC-BY-4.0
+hours_total: ~10 (taxminiy, tekshirilmagan)
+speech_type: read
+use: train+eval
+status: approved
+redistribute: true
+attribution_required: true
+notes: >
+  Ko'p model mualliflari FLEURS test natijasini e'lon qiladi, lekin ba'zilari uni
+  o'qitishga ham qo'shgan. Test bo'lagi faqat baholash uchun.
+verified: 2026-12-02

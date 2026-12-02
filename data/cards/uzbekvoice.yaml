@@ -1,0 +1,14 @@
+id: uzbekvoice
+name: UzbekVoice
+url: https://discourse.mozilla.org/t/creating-open-and-accessible-resources-for-uzbek-the-uzbekvoice-ai-project/112634
+license: unknown (faqat ruxsat bilan)
+hours_total: ~1000+ (boshqa loyihalar ~1020 soat ishlatgan)
+speech_type: read
+use: pending-permission
+status: needs-permission
+redistribute: false
+attribution_required: true
+notes: >
+  Ochiq litsenziya topilmadi. Boshqa loyihalar "UzbekVoice jamoasi ruxsati bilan"
+  ishlatgan. Ishlatishdan oldin jamoadan yozma ruxsat oling va shartlarni shu yerga yozing.
+verified: 2026-12-02

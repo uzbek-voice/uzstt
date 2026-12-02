@@ -1,0 +1,20 @@
+id: usc
+name: Uzbek Speech Corpus (ISSAI)
+url: https://issai.nu.edu.kz/uzbek-asr/
+mirror: https://huggingface.co/datasets/issai/uzbek_speech_corpus
+version: "2021"
+license: CC-BY-4.0
+hours_total: 105
+speakers: 958
+speech_type: read
+use: train+eval
+status: approved
+redistribute: true
+attribution_required: true
+attribution: >
+  Uzbek Speech Corpus (USC), ISSAI va TATU. DOI: 10.48342/drss-8q87.
+  Ilmiy ishlarda: Musaev va boshq., arXiv:2107.14419.
+notes: >
+  Tijoriy foydalanishga ham ruxsat bor, lekin model kartochkasida manba ko'rsatilishi shart.
+  Test bo'lagi UzBench'ning "read" domeniga kiradi — o'qitishga qo'shilmaydi.
+verified: 2026-12-02
