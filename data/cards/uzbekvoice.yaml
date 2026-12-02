@@ -1,14 +1,23 @@
 id: uzbekvoice
-name: UzbekVoice
+name: UzbekVoice (uzbekvoice.ai)
 url: https://discourse.mozilla.org/t/creating-open-and-accessible-resources-for-uzbek-the-uzbekvoice-ai-project/112634
-license: unknown (faqat ruxsat bilan)
-hours_total: ~1000+ (boshqa loyihalar ~1020 soat ishlatgan)
+mirrors:
+  - https://huggingface.co/datasets/DavronSherbaev/uzbekvoice           # xom, 868 090 klip, ~23 GB
+  - https://huggingface.co/datasets/DavronSherbaev/uzbekvoice-filtered  # filtrlangan, 503 378 klip, ~14 GB
+license: >
+  Rasmiy litsenziya topilmadi. Mozilla e'loni (2023-03-27) to'plamni "open-source" va
+  "publicly available" deb ataydi. Filtrlangan HF nusxasida apache-2.0 yozilgan, lekin uni
+  uchinchi shaxs yuklagan; xom nusxada litsenziya yo'q.
+hours_total: ~1400 (Mozilla e'loni bo'yicha); filtrlangan nusxa ~594 soat (uchinchi shaxs hisobi)
 speech_type: read
 use: pending-permission
 status: needs-permission
 redistribute: false
 attribution_required: true
 notes: >
-  Ochiq litsenziya topilmadi. Boshqa loyihalar "UzbekVoice jamoasi ruxsati bilan"
-  ishlatgan. Ishlatishdan oldin jamoadan yozma ruxsat oling va shartlarni shu yerga yozing.
+  2022-yil oktyabr–noyabrda ko'ngillilar gaplarni o'qib yig'gan (Common Voice uslubidagi
+  platforma: ovoz berish, jins, viloyat, tug'ilgan yil maydonlari). Matnlar asosan yangiliklar
+  saytlaridan. Common Voice audiolari kirmagan. O'qitishda ishlatishdan oldin UzbekVoice
+  jamoasidan litsenziyani yozma tasdiqlatib oling (boshqa loyihalar ham "jamoa ruxsati bilan"
+  ishlatgan). Tasdiqlansa — eng katta ochiq o'zbekcha to'plam.
 verified: 2026-12-02
